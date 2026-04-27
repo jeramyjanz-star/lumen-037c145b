@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant%20Garamond:wght@400;600;700;800;900&family=Crimson%20Text:wght@400;500;600&display=swap');
+
+:root {
+  --primary: #1F3A5F;
+  --secondary: #D4AF37;
+  --accent: #F5F1E8;
+  --heading-font: 'Cormorant Garamond', system-ui, sans-serif;
+  --body-font: 'Crimson Text', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--body-font); background: #fff; color: #1a1a1a; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, h5 { font-family: var(--heading-font); }
+img { max-width: 100%; height: auto; }
+a { transition: opacity 0.2s; }
+a:hover { opacity: 0.85; }
+details summary::-webkit-details-marker { display: none; }
+
+@media (max-width: 768px) {
+  section { padding-left: 16px !important; padding-right: 16px !important; }
+}
